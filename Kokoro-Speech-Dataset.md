@@ -7,23 +7,26 @@ with modern speech synthesis systems.
 The texts are from 
 [Aozora Bunko](https://www.aozora.gr.jp/),
 which are the public domain. The audio clips
-are also from
+are from
 [LibriVox project](https://librivox.org/),
 which are also in the public domain.
 Readings are estimated by 
 [MeCab](https://taku910.github.io/mecab/)
 and
-[UniDic Lite](https://pypi.org/project/unidic-lite/).
-Readings are written in a similar style of
+[UniDic Lite](https://pypi.org/project/unidic-lite/)
+from Kanji-Kana mixture writing system.
+Readings are in Romanized-like writing system
+which is similar to the writing system used by
 [Julius](https://github.com/julius-speech/julius).
 
 The audio clips were split and transcripts were aligned automatically by
 [Voice100](https://github.com/kaiidams/voice100).
-100 samples were verified by a human (me).
+100 samples were verified by 
+[Katsuya Iida](katsuya.iida@gmail.com).
 
 ## Books
 
-The dataset contains recording from these books read by
+The dataset contains recordings from these books read by
 [ekzemplaro](https://librivox.org/reader/7044)
 
 - [明暗 (Meian)](https://librivox.org/meian-by-soseki-natsume/) 16:39:29 
