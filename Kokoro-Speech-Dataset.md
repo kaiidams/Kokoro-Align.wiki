@@ -17,13 +17,14 @@ and
 Readings are written in a similar style of
 [Julius](https://github.com/julius-speech/julius).
 
-The transcripts were split and aligned automatically by
+The audio clips were split and transcripts were aligned automatically by
 [Voice100](https://github.com/kaiidams/voice100).
-100 samples are verified by a human (me).
+100 samples were verified by a human (me).
 
 ## Books
 
-The dataset contains recording from these books.
+The dataset contains recording from these books read by
+[ekzemplaro](https://librivox.org/reader/7044)
 
 - [明暗 (Meian)](https://librivox.org/meian-by-soseki-natsume/) 16:39:29 
     [Online text](http://www.aozora.gr.jp/cards/000148/files/782_14969.html)
