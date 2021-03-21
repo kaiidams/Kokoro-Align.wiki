@@ -10,12 +10,13 @@ which are the public domain. The audio clips
 are also from
 [LibriVox project](https://librivox.org/),
 which are also in the public domain.
-Phonemes are estimated by 
+Readings are estimated by 
 [MeCab](https://taku910.github.io/mecab/)
 and
 [UniDic Lite](https://pypi.org/project/unidic-lite/).
+Readings are written in a similar style of
+[Julius](https://github.com/julius-speech/julius).
 
 The transcripts were split and aligned automatically by
 [Voice100](https://github.com/kaiidams/voice100).
 100 samples are verified by a human (me).
-
