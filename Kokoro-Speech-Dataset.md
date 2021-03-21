@@ -1,5 +1,3 @@
-# Kokoro Speech Dataset
-
 Kokoro Speech Dataset is a public domain Japanese speech dataset.
 It contains around 12345 short audio clips of a single speaker reading 8 non-fiction books.
 The format of the metadata is very similar to
